@@ -2,20 +2,11 @@
 layout: default
 ---
 
-<div class="memo-wrapper">
-  <div class="memo-slider">
+<article>
+  <header>
+    <h1>{{ page.title }}</h1>
+    <p><small>{{ page.date | date: "%Y-%m-%d" }}</small></p>
+  </header>
 
-    {% assign memos = site.memo | sort: "order" | reverse %}
-    {% for memo in memos %}
-      <section class="memo-slide">
-        <article>
-          <h3>{{ memo.title }}</h3>
-          <small>{{ memo.date | date: "%Y-%m-%d" }}</small>
-
-          {{ memo.content }}
-        </article>
-      </section>
-    {% endfor %}
-
-  </div>
-</div>
+  {{ content }}
+</article>
