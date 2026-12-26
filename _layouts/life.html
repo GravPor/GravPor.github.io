@@ -5,14 +5,21 @@ layout: default
 <div class="memo-wrapper">
   <div class="memo-slider">
 
-    {% assign memos = site.memo | sort: "order" | reverse %}
-    {% for memo in memos %}
+    {% assign items = site.life | sort: "date" | reverse %}
+
+    {% for item in items %}
       <section class="memo-slide">
         <article>
-          <h3>{{ memo.title }}</h3>
-          <small>{{ memo.date | date: "%Y-%m-%d" }}</small>
 
-          {{ memo.content }}
+          {% if item.image and item.image != "" %}
+            <img src="{{ item.image | relative_url }}"
+                 alt="{{ item.alt | default: '写真' | escape }}">
+          {% endif %}
+
+          <small>{{ item.date | date: "%Y-%m-%d" }}</small>
+
+          {{ item.content }}
+
         </article>
       </section>
     {% endfor %}

@@ -1,4 +1,5 @@
 ---
-layout: memo
-title: Memo
+layout: life
+title: Life
+permalink: /life/
 ---

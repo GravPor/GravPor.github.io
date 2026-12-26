@@ -1,9 +1,8 @@
 title: GravPor
-description: 個人ゲーム制作と日記とメモ
+description: 個人ゲーム制作とメモと日々の記録
 theme: null
 
 markdown: kramdown
-#permalink: /:categories/:title/
 future: true
 
 collections:
@@ -12,6 +11,8 @@ collections:
   memo:
     output: true
     permalink: /memo/:name/
-    
+  life:
+    output: false
+
 exclude:
   - _templates

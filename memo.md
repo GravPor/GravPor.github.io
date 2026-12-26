@@ -1,13 +1,16 @@
 ---
 layout: page
-title: Blog
+title: Memo
+permalink: /memo/
 ---
 
-{% for post in site.posts %}
+{% assign memos = site.memo | sort: "date" | reverse %}
+
+{% for memo in memos %}
 <article>
   <h2>
-    <a href="{{ post.url }}">{{ post.title }}</a>
+    <a href="{{ memo.url }}">{{ memo.title }}</a>
   </h2>
-  <p>{{ post.date | date: "%Y-%m-%d" }}</p>
+  <p>{{ memo.date | date: "%Y-%m-%d" }}</p>
 </article>
 {% endfor %}
