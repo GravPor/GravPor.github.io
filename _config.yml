@@ -12,3 +12,6 @@ collections:
   memo:
     output: true
     permalink: /memo/:name/
+    
+exclude:
+  - _templates
