@@ -14,3 +14,5 @@ collections:
 
 exclude:
   - _templates
+  - _posts/_template.md
+  - _memo/_template.md
