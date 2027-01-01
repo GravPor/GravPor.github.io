@@ -3,11 +3,11 @@ layout: page
 title: GravPor
 ---
 
-ゲーム制作ログと、日々のメモ。
+ゲーム制作と日々の記録。
 
 - 🎮 ゲームの紹介
-- 📓 開発ログ
-- 📷 写真と日記
+- 📓 [Blog：日記と開発ログ](/blog/)
+- 📷 [Memo：写真とひとこと](/memo/)
 
 のんびり更新していきます。
 
@@ -19,7 +19,7 @@ title: GravPor
 {% for post in site.posts limit:3 %}
   <li>
     <strong>{{ post.date | date: "%Y-%m-%d" }}</strong><br>
-    <a href="{{ post.url }}">{{ post.title }}</a>
+    <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
   </li>
 {% endfor %}
 </ul>

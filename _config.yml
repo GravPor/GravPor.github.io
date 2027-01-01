@@ -4,14 +4,12 @@ theme: null
 
 markdown: kramdown
 future: true
+permalink: /blog/:year/:month/:day/:title/
 
 collections:
   pages:
     output: true
   memo:
-    output: true
-    permalink: /memo/:name/
-  life:
     output: false
 
 exclude:

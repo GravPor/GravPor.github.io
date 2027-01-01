@@ -1,8 +1,7 @@
 ---
-# ファイル名例：2026-12-26-diary.md
-layout: memo
-title: "記事のタイトル"
+# ファイル名例：2026-12-26-coffee.md
 date: 2026-12-26
+image: "/assets/img/memo/coffee.jpg"
 ---
 
-ここに本文を書く。
+ここにひとことを書く。
