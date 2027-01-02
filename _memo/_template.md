@@ -1,7 +1,6 @@
 ---
-# ファイル名例：2027-xx-xx-coffee.md
-date: 2027-xx-xx
-image: "/assets/img/memo/xxxxx.jpg"
+# ファイル名例：coffee.md（他の投稿と重複しない名前）
+image: "/assets/img/memo/coffee.jpg"
 ---
 
 ここにひとことを書く。

@@ -5,7 +5,7 @@ layout: default
 <div class="memo-wrapper">
   <div class="memo-slider">
 
-    {% assign items = site.memo | sort: "date" | reverse %}
+    {% assign items = site.memo | sort: "memo_order" %}
 
     {% for item in items %}
       <section class="memo-slide">
@@ -15,8 +15,6 @@ layout: default
             <img src="{{ item.image | relative_url }}"
                  alt="{{ item.alt | default: '写真' | escape }}">
           {% endif %}
-
-          <small>{{ item.date | date: "%Y-%m-%d" }}</small>
 
           {{ item.content }}
 

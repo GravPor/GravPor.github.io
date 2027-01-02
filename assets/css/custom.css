@@ -66,6 +66,8 @@ footer {
 .memo-slide {
   flex: 0 0 100%;
   scroll-snap-align: start;
+  scroll-snap-stop: always;
+  min-width: 0;
   padding: 1rem;
   box-sizing: border-box;
 }
