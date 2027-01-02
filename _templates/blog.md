@@ -1,8 +1,8 @@
 ---
-# ファイル名例：2026-12-26-diary.md
+# ファイル名例：2027-xx-xx-diary.md
 layout: post
 title: "記事のタイトル"
-date: 2026-12-26
+date: 2027-xx-xx
 ---
 
 ここに本文を書く。
