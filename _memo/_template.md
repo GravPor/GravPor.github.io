@@ -1,7 +1,7 @@
 ---
-# ファイル名例：2026-12-26-coffee.md
-date: 2026-12-26
-image: "/assets/img/memo/coffee.jpg"
+# ファイル名例：2027-xx-xx-coffee.md
+date: 2027-xx-xx
+image: "/assets/img/memo/xxxxx.jpg"
 ---
 
 ここにひとことを書く。
